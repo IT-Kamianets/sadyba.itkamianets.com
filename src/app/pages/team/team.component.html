@@ -1,4 +1,38 @@
 <main class="mx-auto max-w-[var(--container)] px-3 pb-8 pt-3 sm:px-4 sm:pb-10">
+	<section
+		class="mb-4 overflow-hidden rounded-[1.2rem] border border-[var(--c-border)] bg-[var(--c-bg-secondary)] shadow-[var(--shadow-sm)]"
+	>
+		<div class="grid gap-0 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,0.72fr)]">
+			<div class="px-4 py-7 sm:px-6 sm:py-8">
+				<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]" translate>
+					Про садибу
+				</p>
+				<h1 class="mt-3 text-[2rem] font-semibold leading-tight text-[var(--c-text-secondary)]">
+					{{ 'Сімейний гостьовий будинок для спокійної подорожі Поділлям' | translate }}
+				</h1>
+				<p class="mt-4 text-sm leading-7 text-[var(--c-text-muted)]">
+				{{ 'Welcome to our cozy corner on Podillia!' | translate }}
+			</p>
+			<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
+				{{ 'Our guesthouse is the perfect place for anyone looking to escape city bustle and enjoy peace. We created every comfort for you: bright private rooms, homey coziness, quiet atmosphere, and modern amenities.' | translate }}
+			</p>
+			<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
+				{{ 'Located near the majestic Kamianets-Podilskyi, the guesthouse will be your reliable and comfortable base for unforgettable trips and exploring the picturesque region.' | translate }}
+				</p>
+			</div>
+
+			<div class="relative min-h-[16rem]">
+				<img
+					class="h-full w-full object-cover"
+					ngSrc="gallery/gallery-2.jpg"
+					[alt]="'Спільна зона для гостей у гостьовому будинку Садиба' | translate"
+					width="900"
+					height="700"
+				/>
+			</div>
+		</div>
+	</section>
+
 	@if (profiles().length) {
 		<section
 			class="overflow-hidden rounded-[1.2rem] border border-[var(--c-border)] bg-[var(--c-bg-secondary)] shadow-[var(--shadow-sm)]"

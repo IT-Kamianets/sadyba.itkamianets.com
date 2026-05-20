@@ -10,10 +10,11 @@ import { LanguageService } from './feature/language/language.service';
 import { TopbarComponent } from './layouts/topbar/topbar.component';
 import { CanonicalService } from './services/canonical.service';
 import { ScrollService } from './services/scroll.service';
+import { TranslatePipe } from './shared/translate.pipe';
 
 @Component({
 	selector: 'app-root',
-	imports: [RouterLink, RouterLinkActive, RouterOutlet, TopbarComponent],
+	imports: [RouterLink, RouterLinkActive, RouterOutlet, TopbarComponent, TranslatePipe],
 	template: `
 		<app-topbar />
 
@@ -37,7 +38,7 @@ import { ScrollService } from './services/scroll.service';
 							<span class="material-symbols-outlined text-[21px]" aria-hidden="true">
 								{{ item.icon }}
 							</span>
-							<span class="truncate">{{ item.label }}</span>
+						<span class="truncate">{{ item.label | translate }}</span>
 						</a>
 					} @else {
 						<button
@@ -47,7 +48,7 @@ import { ScrollService } from './services/scroll.service';
 							<span class="material-symbols-outlined text-[21px]" aria-hidden="true">
 								{{ item.icon }}
 							</span>
-							<span class="truncate">{{ item.label }}</span>
+							<span class="truncate">{{ item.label | translate }}</span>
 						</button>
 					}
 				}
@@ -69,11 +70,11 @@ export class App {
 	);
 
 	protected readonly navItems = [
-		{ label: 'Nav', icon: 'navigation', route: '/navigation', exact: true },
+		{ label: 'Navigation', icon: 'navigation', route: '/navigation', exact: true },
+		{ label: 'Rooms', icon: 'hotel', route: '/rooms', exact: true },
+		{ label: 'Team', icon: 'info', route: '/team', exact: true },
 		{ label: 'Gallery', icon: 'photo_library', route: '/gallery', exact: true },
-		{ label: 'Socials', icon: 'share', route: '/socials', exact: true },
-		{ label: 'Favorite', icon: 'favorite', route: '/favorites', exact: true },
-		{ label: 'Menu', icon: 'restaurant_menu', route: '/', exact: true },
+		{ label: 'Contacts', icon: 'call', route: '/contacts', exact: true },
 	];
 
 	constructor() {
@@ -119,6 +120,7 @@ const _pageTitleKeys: Record<string, string> = {
 	'/jobs': 'Jobs',
 	'/team': 'Team',
 	'/socials': 'Socials',
+	'/contacts': 'Contacts',
 };
 
 function _normalizeTitlePath(url: string): string {

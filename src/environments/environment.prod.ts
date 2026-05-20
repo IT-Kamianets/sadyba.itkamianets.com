@@ -6,7 +6,7 @@ export const environment: {
 	defaultLanguage: string;
 } = {
 	apiUrl: 'https://it.webart.work',
-	companyId: 'demo',
+	companyId: 'sadyba',
 	appVersion: '1.0.0',
 	production: true,
 	defaultLanguage: 'ua',

@@ -32,10 +32,22 @@
 	border-radius: 9999px;
 	background: color-mix(in srgb, var(--c-secondary) 8%, transparent);
 	filter: blur(10px);
+	z-index: -1;
 	pointer-events: none;
 }
 
 .icon-wrap {
 	color: #9dbed7;
 	background: color-mix(in srgb, #9dbed7 14%, var(--c-bg-secondary));
+	position: relative;
+	z-index: 2;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.contact-card > .flex,
+.contact-card > div > .flex {
+	position: relative;
+	z-index: 1;
 }

@@ -10,6 +10,7 @@ import { provideClientHydration, withEventReplay } from '@angular/platform-brows
 import { provideRouter, withRouterConfig } from '@angular/router';
 import { provideNgxCore } from '@wawjs/ngx-core';
 import { provideTranslate } from '@wawjs/ngx-translate';
+import { environment } from '../environments/environment';
 import { routes } from './app.routes';
 import { companyProfile } from './feature/company/company.data';
 import { BootstrapService } from './feature/bootstrap/bootstrap.service';
@@ -51,7 +52,7 @@ export const appConfig: ApplicationConfig = {
 			},
 		}),
 		provideTranslate({
-			defaultLanguage: 'en',
+			defaultLanguage: environment.defaultLanguage,
 			languages: availableLanguages,
 			folder: '/i18n/',
 		}),

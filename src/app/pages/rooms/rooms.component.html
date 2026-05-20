@@ -27,7 +27,7 @@
 					<img
 						class="object-cover"
 						ngSrc="room/room-1.webp"
-						[alt]="'Horeca demo hotel room' | translate"
+						[alt]="'Кімната Садиби біля Кам’янця-Подільського' | translate"
 						fill
 						priority
 						sizes="(max-width: 1023px) 100vw, 60vw"
@@ -36,27 +36,27 @@
 
 				<div class="flex flex-col justify-center px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-10">
 					<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
-						{{ 'Rooms' | translate }}
+						{{ 'Номери' | translate }}
 					</p>
 					<h1 class="mt-3 text-[2rem] font-semibold leading-tight text-[var(--c-text-secondary)] sm:text-[2.4rem]">
-						{{ 'Demo rooms page for HoReCa businesses' | translate }}
+						{{ 'Номери для тихого сімейного відпочинку біля Кам’янця-Подільського' | translate }}
 					</h1>
 					<p class="mt-4 text-sm leading-7 text-[var(--c-text-muted)]">
 						{{
-							'This section can be adapted for a hotel, hotel and restaurant complex, guest house, apartment hotel, or countryside retreat.'
+							'Садиба пропонує приватні кімнати для сімей, пар і мандрівників авто, які шукають спокійне практичне місце для відпочинку на Поділлі.'
 								| translate
 						}}
 					</p>
 					<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
 						{{
-							'Show room categories, key amenities, photos, prices, and a quick way for guests to book.'
+							'Гостям доступні Wi-Fi, паркування, сімейні номери, номери для некурців, спільна кухня та затишна загальна зона.'
 								| translate
 						}}
 					</p>
 					<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
 						{{ 'Room rates from' | translate }}
 						<span class="font-semibold text-[var(--c-text-secondary)]">
-							{{ 'from UAH 1800/night' | translate }}
+							{{ 'уточнюйте у господарів перед бронюванням' | translate }}
 						</span>.
 					</p>
 				</div>
@@ -66,11 +66,11 @@
 				<div class="grid gap-6 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
 					<div>
 						<h2 class="text-lg font-semibold text-[var(--c-text-secondary)]">
-							{{ 'What is available for guests' | translate }}
+							{{ 'Що доступно гостям' | translate }}
 						</h2>
 						<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
 							{{
-								'Add the services that matter for your property: breakfast, restaurant, parking, spa, conference hall, transfer, or pet-friendly stays.'
+								'Тут усе зосереджено на простому комфортному перебуванні: відпочинок після дороги, тихий вечір і зручний доступ до туристичних місць.'
 									| translate
 							}}
 						</p>
@@ -113,17 +113,17 @@
 								</p>
 								<div class="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
 									<p class="text-sm font-semibold uppercase tracking-[0.12em] text-[var(--c-secondary)]">
-										{{ 'Rate' | translate }}
+										{{ 'Тариф' | translate }}
 										@if (room.price) {
 											<span>: {{ room.price | translate }}</span>
 										}
 									</p>
 									<a
 										class="inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--c-secondary)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--c-bg-primary)]"
-										href="tel:+380970000000"
-										[attr.aria-label]="'Call to book a room' | translate"
+										href="tel:+380000000000"
+										[attr.aria-label]="'Зателефонувати щодо номера' | translate"
 									>
-										{{ 'Book now' | translate }}
+										{{ 'Уточнити бронювання' | translate }}
 									</a>
 								</div>
 							</div>
@@ -136,14 +136,14 @@
 				<div class="grid gap-4 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
 					<div class="rounded-[1.25rem] border border-[var(--c-border)] bg-[var(--c-bg-primary)] p-5 sm:p-6">
 						<p class="text-[12px] font-semibold uppercase tracking-[0.18em] text-[var(--c-secondary)]">
-							{{ 'Booking' | translate }}
+							{{ 'Бронювання' | translate }}
 						</p>
 						<h2 class="mt-3 text-[1.5rem] font-semibold text-[var(--c-text-secondary)]">
-							{{ 'Contact us in the way that works for you' | translate }}
+							{{ 'Зв’яжіться перед заїздом' | translate }}
 						</h2>
 						<p class="mt-3 text-sm leading-7 text-[var(--c-text-muted)]">
 							{{
-								'Use this block for phone, messengers, or a booking form. The demo version includes safe test contacts.'
+								'Точний телефон, месенджери та ціни залишені placeholders, доки бізнес не надасть підтверджені контакти.'
 									| translate
 							}}
 						</p>
@@ -173,7 +173,7 @@
 				<img
 					class="mx-auto h-auto w-24 opacity-90 sm:w-28"
 					ngSrc="logo.png"
-					alt="Horeca"
+					alt="Садиба"
 					width="720"
 					height="720"
 				/>

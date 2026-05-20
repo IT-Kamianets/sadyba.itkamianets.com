@@ -10,10 +10,24 @@
 		radial-gradient(circle at bottom right, rgb(160 116 42 / 0.1), transparent 24%);
 }
 
-.room-card a,
-.contact-card {
+.room-card a {
 	background:
 		linear-gradient(135deg, rgb(160 116 42 / 0.96), rgb(196 154 69 / 0.96));
+}
+
+.contact-card {
+	background: var(--c-bg-secondary);
+	border-color: var(--c-border);
+	color: var(--c-text-secondary);
+}
+
+.contact-card:hover,
+.contact-card:focus-visible {
+	background: var(--c-bg-primary);
+}
+
+.contact-card p {
+	color: var(--c-text-secondary);
 }
 
 .amenity-chip {

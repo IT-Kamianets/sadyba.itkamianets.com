@@ -33,10 +33,12 @@ export class CanonicalService {
 
 		if (this._isBrowser) {
 			this._metaService.setLink({ canonical });
+			this._setMetaProperty('og:url', canonical);
 			return;
 		}
 
 		this._setCanonicalOnDocument(canonical);
+		this._setMetaProperty('og:url', canonical);
 	}
 
 	private _setCanonicalOnDocument(canonical: string) {
@@ -55,5 +57,19 @@ export class CanonicalService {
 		}
 
 		link.setAttribute('href', canonical);
+	}
+
+	private _setMetaProperty(property: string, content: string) {
+		let tag = this._document.head.querySelector<HTMLMetaElement>(
+			`meta[property="${property}"]`,
+		);
+
+		if (!tag) {
+			tag = this._document.createElement('meta');
+			tag.setAttribute('property', property);
+			this._document.head.appendChild(tag);
+		}
+
+		tag.setAttribute('content', content);
 	}
 }

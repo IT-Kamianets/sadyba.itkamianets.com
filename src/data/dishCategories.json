@@ -1,26 +1,32 @@
 [
 	{
-		"name": "Food",
-		"description": "",
+		"name": "Для гостей",
+		"description": "Прості страви й напої для комфортного перебування.",
 		"parent": "",
-		"slug": "food"
+		"slug": "guest-food"
 	},
 	{
-		"name": "Drinks",
-		"description": "",
+		"name": "Напої",
+		"description": "Кава, чай і напої у лаунж-зоні.",
 		"parent": "",
 		"slug": "drinks"
 	},
 	{
-		"name": "Breakfasts",
-		"description": "Morning meals and light starters.",
-		"parent": "food",
+		"name": "Сніданки",
+		"description": "Легкі ранкові страви для гостей.",
+		"parent": "guest-food",
 		"slug": "breakfasts"
 	},
 	{
-		"name": "Coffee",
-		"description": "Hot and cold coffee drinks.",
+		"name": "Домашні гостинці",
+		"description": "Прості локальні частування за наявності.",
+		"parent": "guest-food",
+		"slug": "homemade-snacks"
+	},
+	{
+		"name": "Кава та чай",
+		"description": "Теплі напої для спокійної перерви.",
 		"parent": "drinks",
-		"slug": "coffee"
+		"slug": "coffee-and-tea"
 	}
 ]

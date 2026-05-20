@@ -2,35 +2,35 @@
 	color-scheme: light;
 
 	/* brand / actions */
-	--c-primary: #a97845;
-	--c-primary-hover: #92663a;
-	--c-secondary: #5b4030;
-	--c-secondary-hover: #483225;
+	--c-primary: #7a8f5a;
+	--c-primary-hover: #667948;
+	--c-secondary: #8b5e3c;
+	--c-secondary-hover: #724b2f;
 
 	/* surfaces */
-	--c-bg-primary: #f3ebe2;
-	--c-bg-secondary: #fff8f1;
-	--c-bg-tertiary: #e7d8c7;
+	--c-bg-primary: #f6f1e8;
+	--c-bg-secondary: #fffaf2;
+	--c-bg-tertiary: #e5dccb;
 
 	/* content */
-	--c-text-primary: #6f5847;
-	--c-text-secondary: #2f2118;
-	--c-text-muted: #9a816d;
-	--c-placeholder: #9a816db3;
+	--c-text-primary: #5f594d;
+	--c-text-secondary: #27231d;
+	--c-text-muted: #7f7566;
+	--c-placeholder: #7f7566b3;
 
 	/* borders & elevation */
-	--c-border: #d6c1ad;
-	--shadow-sm: 0 1px 2px rgba(47, 33, 24, 0.08);
-	--shadow-md: 0 10px 30px rgba(47, 33, 24, 0.16);
+	--c-border: #d5c9b6;
+	--shadow-sm: 0 1px 2px rgba(39, 35, 29, 0.08);
+	--shadow-md: 0 10px 30px rgba(39, 35, 29, 0.14);
 
 	/* typography */
-	--ff-base: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+	--ff-base: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
 	--fs: 16px;
-	--letter-spacing: 0.3px;
+	--letter-spacing: 0;
 
 	/* radius */
 	--radius: 8px;
-	--radius-card: 12px;
+	--radius-card: 8px;
 	--radius-btn: 999px;
 
 	/* spacing */
@@ -59,36 +59,36 @@
 	--motion-slow: 0.4s;
 
 	/* focus */
-	--focus-ring: 0 0 0 3px rgba(169, 120, 69, 0.24);
+	--focus-ring: 0 0 0 3px rgba(122, 143, 90, 0.24);
 }
 
 html[data-mode='dark'] {
 	color-scheme: dark;
 
 	/* brand / actions */
-	--c-primary: #c3925f;
-	--c-primary-hover: #d4a675;
-	--c-secondary: #f0e0cf;
-	--c-secondary-hover: #fff3e7;
+	--c-primary: #9fb47a;
+	--c-primary-hover: #b2c78d;
+	--c-secondary: #e7c6a3;
+	--c-secondary-hover: #f5d9b9;
 
 	/* surfaces */
-	--c-bg-primary: #1c140f;
-	--c-bg-secondary: #281d16;
-	--c-bg-tertiary: #35271d;
+	--c-bg-primary: #1f211b;
+	--c-bg-secondary: #292b24;
+	--c-bg-tertiary: #35372e;
 
 	/* borders & elevation */
-	--c-border: #4d392b;
+	--c-border: #4a4a3d;
 	--shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
 	--shadow-md: 0 10px 30px rgba(0, 0, 0, 0.5);
 
 	/* content */
-	--c-text-primary: #ccb39a;
-	--c-text-secondary: #fff7ef;
-	--c-text-muted: #a88f78;
-	--c-placeholder: #a88f78cc;
+	--c-text-primary: #d2c6b2;
+	--c-text-secondary: #fff9ed;
+	--c-text-muted: #b7aa96;
+	--c-placeholder: #b7aa96cc;
 
 	/* focus */
-	--focus-ring: 0 0 0 3px rgba(195, 146, 95, 0.28);
+	--focus-ring: 0 0 0 3px rgba(159, 180, 122, 0.28);
 }
 
 html[data-density='compact'] {

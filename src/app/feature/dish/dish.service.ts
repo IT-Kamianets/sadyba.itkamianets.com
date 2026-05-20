@@ -7,7 +7,7 @@ const FAVORITE_DISHES_STORAGE_KEY = 'favorite-dishes';
 
 const _fallbackDishes: Dish[] = (dishesData as Dish[]).map((dish) => ({
 	...dish,
-	price: dish.price ?? 0,
+	price: dish.price ?? null,
 	description: dish.description ?? '',
 	fullDescription: dish.fullDescription ?? '',
 	labels: dish.labels ?? [],

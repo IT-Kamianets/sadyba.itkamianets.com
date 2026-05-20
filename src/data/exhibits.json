@@ -1,17 +1,47 @@
 [
 	{
-		"slug": "horeca-bar-service-photo",
-		"src": "gallery/demo-1.webp",
-		"alt": "Horeca bar service photo"
+		"slug": "sadyba-entrance",
+		"src": "gallery/gallery-1.jpg",
+		"alt": "Вхід у гостьовий будинок Садиба"
 	},
 	{
-		"slug": "horeca-hotel-reception-photo-1",
-		"src": "gallery/demo-2.webp",
-		"alt": "Horeca hotel reception photo"
+		"slug": "sadyba-front-view",
+		"src": "gallery/gallery-2.jpg",
+		"alt": "Фасад готелю та під'їзд"
 	},
 	{
-		"slug": "horeca-hotel-reception-photo-2",
-		"src": "gallery/demo-3.webp",
-		"alt": "Horeca hotel reception photo"
+		"slug": "sadyba-yard-path",
+		"src": "gallery/gallery-3.jpg",
+		"alt": "Доріжка й зелена ділянка подвір'я"
+	},
+	{
+		"slug": "sadyba-porch",
+		"src": "gallery/gallery-4.jpg",
+		"alt": "Тераса та вхідна арка"
+	},
+	{
+		"slug": "sadyba-garden",
+		"src": "gallery/gallery-5.jpg",
+		"alt": "Озеленення та декоративні кущі"
+	},
+	{
+		"slug": "sadyba-yard-detail",
+		"src": "gallery/gallery-6.jpg",
+		"alt": "Деталі ландшафтного оформлення"
+	},
+	{
+		"slug": "sadyba-back-garden",
+		"src": "gallery/gallery-7.jpg",
+		"alt": "Затишна зона відпочинку на подвір'ї"
+	},
+	{
+		"slug": "sadyba-garden-house",
+		"src": "gallery/gallery-8.jpg",
+		"alt": "Мала садиба та декоративні елементи"
+	},
+	{
+		"slug": "sadyba-patio",
+		"src": "gallery/gallery-9.jpg",
+		"alt": "Патіо і зелена газонна зона"
 	}
 ]

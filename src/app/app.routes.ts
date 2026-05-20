@@ -114,6 +114,14 @@ export const routes: Routes = [
 			import('./pages/socials/socials.component').then((m) => m.SocialsComponent),
 	},
 	{
+		path: 'contacts',
+		data: {
+			meta: buildRouteMeta('/contacts'),
+		},
+		loadComponent: () =>
+			import('./pages/socials/socials.component').then((m) => m.SocialsComponent),
+	},
+	{
 		path: '**',
 		redirectTo: '/',
 	},

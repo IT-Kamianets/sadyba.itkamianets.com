@@ -19,16 +19,16 @@ export class RoomsComponent {
 	private readonly _roomService = inject(RoomService);
 
 	protected readonly amenities = [
-		'Comfortable rooms',
-		'Breakfast for guests',
-		'Restaurant or cafe on site',
-		'Room service',
+		'Комфортні кімнати',
+		'Сніданок для гостей',
+		'Спільна кухня',
+		'Сімейні номери',
 		'Wi-Fi in rooms',
-		'Parking',
-		'Work area',
-		'Air conditioning',
-		'Transfer on request',
-		'Booking support',
+		'Паркування',
+		'Номери для некурців',
+		'Зелена зона',
+		'Лаунж-зона',
+		'Цілодобова підтримка заїзду',
 	];
 	protected readonly loadingCards = [1, 2, 3];
 	protected readonly rooms = this._roomService.rooms;
@@ -37,19 +37,19 @@ export class RoomsComponent {
 
 	protected readonly contactLinks: ContactLink[] = [
 		{
-			label: 'Call us',
-			href: 'tel:+380970000000',
-			description: '+38 097 000 00 00',
+			label: 'Зателефонувати',
+			href: 'tel:+380679815939',
+			description: '+38 67 981 59 39',
 		},
 		{
-			label: 'Chat on Viber',
-			href: 'https://example.com/horeca-demo/viber',
-			description: 'Demo chat for quick booking',
+			label: 'Написати щодо наявності',
+			href: 'https://www.booking.com/hotel/ua/sadiba-s-smotrich-kam-39-ianets-podils-kogo-r-n-khmel-nits-ka-obl.uk.html',
+			description: 'Booking.com',
 		},
 		{
-			label: 'Chat on Telegram',
-			href: 'https://example.com/horeca-demo/telegram',
-			description: '@horeca_demo',
+			label: 'Розташування',
+			href: 'https://maps.app.goo.gl/HwMdZmKbT6uidfhr9',
+			description: "вулиця Героїв Майдану, 10a, Кам'янець-Подільський, 32370",
 		},
 	];
 }
